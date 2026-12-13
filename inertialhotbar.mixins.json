@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.inertialhotbar.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "GuiGraphicsExtractorMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

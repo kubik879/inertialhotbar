@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "inertialhotbar",
+  "version": "${version}",
+  "name": "Inertial Hotbar",
+  "description": "Хотбар (вместе с полосками и названием предмета) инерционно покачивается с камерой, его можно сдвигать, а в простое он становится полупрозрачным.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.inertialhotbar.InertialHotbarClient"]
+  },
+  "mixins": ["inertialhotbar.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
